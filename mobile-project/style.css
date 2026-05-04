@@ -1,0 +1,43 @@
+.mobile {
+    color: white;
+    background-color: black;
+    text-align: center;
+    padding: 10px;
+}
+
+.head {
+    display: flex;
+    background-color: black;
+    color: white;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 50px;
+}
+
+.body {
+    color: black;
+    text-align: center;
+}
+
+.pound {
+    background-color: #ffffff;
+    width: 250px;
+    padding: 15px;
+    margin: 10px;
+    text-align: center;
+    display: inline-block;
+    min-height: 350px;
+    border-radius: 16px;
+    border: 2px solid #cccccc;
+}
+
+button {
+    color: white;
+    background-color: green;
+    padding: 10px;
+    width: 120px;
+    border-radius: 16px;
+    border: none;
+    height: 36px;
+    cursor: pointer;
+}
